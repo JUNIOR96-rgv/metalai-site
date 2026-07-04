@@ -1,36 +1,41 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ⚒️ MetalAI - Plataforma Industrial & Assistente Técnico
 
-## Getting Started
+O **MetalAI** é uma aplicação web moderna voltada para o setor metalúrgico e de serralheria. O projeto combina uma experiência de catálogo interativo de materiais (como Metalon, Chapas e Ferragens) com ferramentas automatizadas, incluindo uma calculadora de peso/quantidade estrutural e um assistente técnico inteligente integrado.
 
-First, run the development server:
+O site conta com um sistema completo de gerenciamento de tema (Modo Dia e Modo Noite) integrado nativamente com o ecossistema do Tailwind CSS v4.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🚀 Funcionalidades Clave
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+* **Catálogo Interativo:** Visualização de produtos metalúrgicos com opção de adicionar ao carrinho em tempo real.
+* **Simulador de Orçamento:** Fluxo completo de simulação de compra com cálculo automático de valores e tela de checkout demonstrativa (PIX/Cartão).
+* **Calculadora Industrial:** Ferramenta para planejar projetos, calculando pesos estimados e quantidades de materiais.
+* **Assistente Técnico Integrado:** Chatbot inteligente focado em metalurgia para tirar dúvidas frequentes de clientes sobre materiais e uso da plataforma (100% gratuito, baseado em árvore de decisão local).
+* **Dark/Light Mode Nativo:** Alternância fluida de temas adaptada às diretivas dinâmicas do Tailwind CSS v4.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🛠️ Tecnologias Utilizadas
 
-To learn more about Next.js, take a look at the following resources:
+O projeto foi construído utilizando as ferramentas mais modernas do ecossistema React/Next.js:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+* **[Next.js](https://nextjs.org/)** (App Router) - Framework React para produção.
+* **[React](https://react.dev/)** - Biblioteca para construção de interfaces.
+* **[Tailwind CSS v4](https://tailwindcss.com/)** - Estilização rápida e utilitária de alta performance.
+* **[Lucide React](https://lucide.dev/)** - Pacote de ícones limpos e minimalistas.
+* **TypeScript** - Tipagem estática para maior segurança do código.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## 💻 Como Rodar o Projeto Localmente
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Siga os passos abaixo para clonar e executar o projeto na sua máquina:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Pró-requisitos
+Você precisará do [Node.js](https://nodejs.org/) instalado em seu computador.
+
+### Passos
+1. **Clone o repositório:**
+   ```bash
+   git clone [https://github.com/SEU_USUARIO/SEU_REPOSITORIO.git](https://github.com/SEU_USUARIO/SEU_REPOSITORIO.git)
