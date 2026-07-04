@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+/* 1. Ativa a variante de modo escuro oficial do Tailwind v4 usando a classe .dark */
+@variant dark (&:where(.dark, .dark *));
+
+/* 2. Define as variáveis de cores globais do seu tema */
+@theme {
+  --color-brand-dark: #0f172a;
+  --color-brand-gray: #334155;
+  --color-brand-accent: #ea580c;
+  
+  /* Suas variáveis personalizadas mapeadas para classes do Tailwind */
+  --color-bg-principal: var(--bg-principal);
+  --color-texto-principal: var(--texto-principal);
+}
+
+/* 3. Configuração dos Temas usando as variáveis nativas do CSS */
+:root {
+  /* Padrão: Modo Escuro (Como o seu site começa) */
+  --bg-principal: #020617; /* Seu azul escuro original da loja */
+  --texto-principal: #ffffff;
+}
+
+/* Quando o botão for clicado e remover a classe 'dark' (Modo Claro) */
+html:not(.dark) {
+  --bg-principal: #f8fafc; /* Fundo claro */
+  --texto-principal: #0f172a; /* Texto escuro */
+}
+
+/* 4. Aplicação automática no corpo do site */
+body {
+  background-color: var(--bg-principal);
+  color: var(--texto-principal);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* 5. Ajustes automáticos para os cards da loja mudarem sozinhos */
+html:not(.dark) div.bg-slate-900,
+html:not(.dark) button.bg-slate-800 {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+  border-color: #e2e8f0 !important;
+}
+
+html:not(.dark) div.bg-slate-950 {
+  background-color: #f1f5f9 !important;
+}
